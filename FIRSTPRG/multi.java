@@ -11,5 +11,4 @@ public class multi {
     System.out.println("product of 2 number  "+prod);
 
     }
-    
 }
